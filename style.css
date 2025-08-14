@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: #f57c00;
+  color: white;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+  cursor: default;
+}
+
+thead th {
+  text-align: center;
+  font-weight: bold;
+}
+
+tbody tr td {
+  border-bottom: 1px solid #ddd;
+}
+
+.timeline {
+  position: relative;
+  text-align: center;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 49.5%;
+  width: 2px;
+  background: #aaa;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background: #555;
+  border-radius: 50%;
+  display: inline-block;
+  position: relative;
+  z-index: 1;
+}
+
+.arrival {
+  color: #4CAF50;
+  font-weight: bold;
+  text-align: center;
+}
+
+.departure {
+  color: #e91e63;
+  font-weight: bold;
+  text-align: center;
+}
